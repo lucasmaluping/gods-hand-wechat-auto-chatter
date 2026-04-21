@@ -1,0 +1,22 @@
+# Images & Screenshots
+scratch/
+debug/
+*.png
+*.jpg
+
+# Compiled Binaries
+unread_detector
+ocr_tool
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
