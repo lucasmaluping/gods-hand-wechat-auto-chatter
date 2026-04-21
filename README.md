@@ -60,7 +60,7 @@ python3 chat_controller.py
 ## 关于我们
 - **出品**: 北京研析文化发展有限公司
 - **GitHub**: [lucasmaluping](https://github.com/lucasmaluping)
-- **联系电话**: 15110141032
+- **联系邮箱**: mlpabcd@sina.com
 
 ---
 *If this project helps you, give it a ⭐️!*
